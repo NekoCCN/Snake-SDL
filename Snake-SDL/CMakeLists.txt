@@ -9,4 +9,6 @@ if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Snake-SDL PROPERTY CXX_STANDARD 20)
 endif()
 
+target_link_libraries(Snake-SDL SDL3-static)
+
 # TODO: 如有需要，请添加测试并安装目标。

@@ -11,5 +11,11 @@ endif()
 
 project ("Snake-SDL")
 
+# Add SDL
+set (BUILD_SHARED_LIBS false)
+set (SDL_STATIC true)
+add_subdirectory ("SDL")
+include_directories ("SDL/include")
+
 # 包含子项目。
 add_subdirectory ("Snake-SDL")
